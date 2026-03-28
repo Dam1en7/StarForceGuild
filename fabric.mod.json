@@ -1,0 +1,13 @@
+{
+    "schemaVersion": 1,
+    "authors": [
+        "Damien"
+    ],
+    "environment": "*",
+    "id": "sfg",
+    "version": "1.0.0",
+    "name": "Star Force Guild",
+    "description": "Damien's Megaman addon for palladium!",
+    "icon": "logo.png",
+    "license": "All rights reserved"
+}

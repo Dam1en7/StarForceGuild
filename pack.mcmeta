@@ -1,0 +1,13 @@
+{
+    "pack": {
+        "id": "sfg",
+        "pack_format": 15,
+        "description": "Damien's Megaman addon for palladium!",
+        "version": "1.0.0"
+    },
+    "dependencies": {
+        "common": {},
+        "fabric": {},
+        "forge": {}
+    }
+}
