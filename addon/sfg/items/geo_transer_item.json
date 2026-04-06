@@ -1,0 +1,22 @@
+{
+    "type": "palladium:armor",
+    "slot": "chest",
+    "armor_material": "minecraft:leather",
+    "armor_renderer": "sfg:geo_transer_item",
+    "openable": false,
+    "opening_time": 10,
+    "opened_sound": "minecraft:item.armor.equip_leather",
+    "closed_sound": "minecraft:item.armor.equip_leather",
+    "opening_toggle_sound": "minecraft:item.armor.equip_leather",
+    "max_stack_size": 1,
+    "creative_mode_tab": "minecraft:combat",
+    "rarity": "rare",
+    "is_fire_resistant": true,
+    "tooltip": [
+        {
+            "translate": "item.sfg.geo_transer_item.description",
+            "color": "#30A8C0",
+            "underlined": false
+        }
+    ] 
+}

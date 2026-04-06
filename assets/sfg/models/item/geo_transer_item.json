@@ -1,0 +1,6 @@
+{
+    "parent": "minecraft:item_generated",
+    "textures": {
+        "layer0":"sfg:item/geo_transer_item"
+    }
+}
