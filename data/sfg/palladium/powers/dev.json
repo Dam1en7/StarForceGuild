@@ -1,0 +1,113 @@
+{
+    "name": "Dev",
+    "persistent_data": true,
+    "background": "minecraft:textures/block/white_wool.png",
+    "icon": "palladium:multiversal_extrapolator",
+    "gui_display_type": "list",
+    "abilities": {"reload": {
+        "type": "palladium:command",
+        "icon": "minecraft:barrier",
+        "title": "Reload",
+        "bar_color": "purple",
+        "hidden": false,
+        "hidden_in_bar": false,
+        "list_index": -1,
+        "gui_position": "null",
+        "description": "Reload the server",
+        "first_tick_commands": [],
+        "last_tick_commands": [],
+        "commands": [
+            "reload"
+        ],
+        "conditions": {
+            "enabling": [            {
+                            "type": "palladium:action",
+                            "cooldown": 0,
+                            "key_type": "key_bind",
+                            "needs_empty_hand": false,
+                            "allow_scrolling_when_crouching": true
+                        }],
+            "unlocking": []
+        }
+    },
+    "day": {
+        "type": "palladium:command",
+        "icon": "minecraft:yellow_wool",
+        "title": "Day",
+        "bar_color": "purple",
+        "hidden": false,
+        "hidden_in_bar": false,
+        "list_index": -1,
+        "gui_position": "null",
+        "description": "null",
+        "first_tick_commands": [],
+        "last_tick_commands": [],
+        "commands": [
+            "time set day"
+        ],
+        "conditions": {
+            "enabling": [            {
+                            "type": "palladium:action",
+                            "cooldown": 0,
+                            "key_type": "key_bind",
+                            "needs_empty_hand": false,
+                            "allow_scrolling_when_crouching": true
+                        }],
+            "unlocking": []
+        }
+    },
+    "night": {
+        "type": "palladium:command",
+        "icon": "minecraft:black_wool",
+        "title": "Night",
+        "bar_color": "purple",
+        "hidden": false,
+        "hidden_in_bar": false,
+        "list_index": -1,
+        "gui_position": "null",
+        "description": "null",
+        "first_tick_commands": [],
+        "last_tick_commands": [],
+        "commands": [
+            "time set night"
+        ],
+        "conditions": {
+            "enabling": [            {
+                            "type": "palladium:action",
+                            "cooldown": 0,
+                            "key_type": "key_bind",
+                            "needs_empty_hand": false,
+                            "allow_scrolling_when_crouching": true
+                        }],
+            "unlocking": []
+        }
+    },
+    "clear rain": {
+        "type": "palladium:command",
+        "icon": "minecraft:water_bucket",
+        "title": "Clear rain",
+        "bar_color": "purple",
+        "hidden": false,
+        "hidden_in_bar": false,
+        "list_index": -1,
+        "gui_position": "null",
+        "description": "null",
+        "first_tick_commands": ["say Let there be light!"],
+        "last_tick_commands": [],
+        "commands": [
+            "weather clear"
+        ],
+        "conditions": {
+            "enabling": [            {
+                            "type": "palladium:action",
+                            "cooldown": 0,
+                            "key_type": "key_bind",
+                            "needs_empty_hand": false,
+                            "allow_scrolling_when_crouching": true
+                        }],
+            "unlocking": []
+        }
+    }
+
+    }
+}

@@ -1,0 +1,43 @@
+{
+    "name": "Geo Stelar",
+    "persistent_data": true,
+    "background": "minecraft:textures/block/light_blue_wool.png",
+    "icon": "sfg:textures/icons/geo_icon.png",
+    "gui_display_type": "tree",
+    "abilities": { "name": {
+        "type": "palladium:name_change",
+        "icon": "minecraft:name_tag",
+        "title": "Name",
+        "bar_color": "light_gray",
+        "hidden": false,
+        "hidden_in_bar": true,
+        "list_index": -1,
+        "gui_position": "null",
+        "description": "null",
+        "name": {
+            "text": "Geo Stelar"
+        },
+        "conditions": {
+            "enabling": [],
+            "unlocking": []
+        }
+    },
+    "transer_render_layer": {
+        "type": "palladium:render_layer",
+        "icon": "minecraft:blaze_rod",
+        "title": "null",
+        "bar_color": "light_gray",
+        "hidden": true,
+        "hidden_in_bar": true,
+        "list_index": -1,
+        "gui_position": "null",
+        "description": "Shows a transer on the player's skin",
+        "render_layer": "sfg:geo_transer",
+        "conditions": {
+            "enabling": [],
+            "unlocking": []
+        }
+    }
+
+    }
+}
